@@ -1,0 +1,48 @@
+import random
+
+print("titulo: Nombre de la película")
+print("genero: Género cinematográfico")
+print(int("duracion_min: Duración en minutos"))
+print(int("clasificacion: Clasificación de audiencia"))
+print("idioma: Idioma original de la película")
+print("es_3d: Indica si la función es en formato 3D")
+
+print("peliculas")
+print("'P101': ['Luz de Otoño', 'drama', 110, 'B', 'Español', False],")
+print("'P102': ['Noche Neón', 'acción', 125, 'C', 'Ingles', True],")
+print("'P103': ['Planeta Agua', 'documental', 90, 'A', 'Español', False],")
+print("'P104': ['Risa Total', 'comedia', 105, 'A', 'Español', True],")
+print("'P105': ['Código Zero', 'thriller', 118, 'C', 'Ingles', True],")
+print("'P106': ['Viaje Lunar', 'ciencia ficción', 132, 'B', 'Ingles', False],")
+
+print(int("precio: Precio de la entrada en pesos"))
+print(int("cupos: Cantidad de cupos disponibles para esa función"))
+
+print("cartelera")
+print("'P101': [5990, 40],")
+print("'P102': [7990, 0],")
+print("'P103': [4990, 25],")
+print("'P104': [6990, 12],")
+print("'P105': [8990, 8],")
+print("'P106': [7490, 3],")
+
+print("MENU PRINCIPAL")
+print("1. Cupos por genero")
+print("2. Búsqueda de películas por rango de precio")
+print("3. Actualizar precio de película")
+print("4. Agregar película")
+print("5. Eliminar película")
+print("6. Salir")
+
+print("Agregar pelicula")
+print("código: No vacío ni solo espacios en blanco, y que no exista ya en los diccionarios")
+print("título: No vacío ni solo espacios en blanco")
+print("género: No vacío ni solo espacios en blanco")
+print(int("duración: Número entero mayor que cero"))
+print("clasificación: Debe ser exactamente 'A', 'B' o 'C'")
+print("idioma: No vacío ni solo espacios en blanco")
+print("es_3d: El usuario ingresa 's' o 'n'. El sistema almacena True si es 's', False si es 'n'")
+print(int("precio: Número entero mayor que cero"))
+print(int("cupos: Número entero mayor o igual a cero"))
+
+print("salir: Programa finalizado")
